@@ -1,0 +1,3 @@
+# Notes, the index, and the script use LF on every OS, so -Publish never
+# commits a line-ending-only rewrite.
+* text=auto eol=lf
